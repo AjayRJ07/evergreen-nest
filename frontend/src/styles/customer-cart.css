@@ -1,0 +1,333 @@
+/* =========================
+GLASS CART CONTAINER
+========================= */
+
+.cart-glass-container {
+
+    width: 100%;
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    padding: 35px;
+
+    border-radius: 14px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(14px);
+
+    animation: slideInTop .7s ease;
+
+    border: 1px solid rgba(255, 255, 255, 0.30);
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+
+    max-height: calc(100vh - 240px);
+
+    overflow-y: auto;
+
+}
+
+
+/* =========================
+TITLE
+========================= */
+
+.customer-cart-title {
+
+    color: white;
+
+    font-size: 26px;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* =========================
+EMPTY TEXT
+========================= */
+
+.cart-empty {
+
+    color: rgba(255, 255, 255, 0.75);
+
+}
+
+
+/* =========================
+CART ITEM ROW
+========================= */
+
+.cart-item {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 18px;
+
+    margin-bottom: 16px;
+
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    border: 1px solid rgba(255, 255, 255, 0.20);
+
+}
+
+
+/* =========================
+IMAGE
+========================= */
+
+.cart-item-image {
+
+    width: 80px;
+    height: 80px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+
+}
+
+
+/* =========================
+ITEM INFO
+========================= */
+
+.cart-item-info {
+
+    flex: 1;
+
+    margin-left: 18px;
+
+}
+
+.cart-item-name {
+
+    color: white;
+
+    font-weight: 600;
+
+    font-size: 16px;
+
+}
+
+
+/* =========================
+QUANTITY
+========================= */
+
+.cart-quantity-controls {
+
+    margin-top: 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+.cart-quantity-controls button {
+
+    width: 30px;
+    height: 30px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #2d6a4f;
+
+    color: white;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+}
+
+.cart-quantity-controls button:hover {
+
+    background: #1b4332;
+
+}
+
+.cart-quantity-controls span {
+
+    font-weight: 600;
+
+    color: white;
+
+}
+
+
+/* =========================
+RIGHT SIDE
+========================= */
+
+.cart-item-right {
+
+    text-align: right;
+
+}
+
+.cart-subtotal {
+
+    font-weight: 600;
+
+    color: #9be3b5;
+
+}
+
+
+/* =========================
+REMOVE BUTTON
+========================= */
+
+.cart-remove-btn {
+
+    margin-top: 8px;
+
+    padding: 6px 12px;
+
+    border-radius: 6px;
+
+    border: none;
+
+    background: rgba(255, 255, 255, 0.20);
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+.cart-remove-btn:hover {
+
+    background: rgba(255, 255, 255, 0.35);
+
+}
+
+
+/* =========================
+STOCK WARNING
+========================= */
+
+.cart-stock-warning {
+
+    color: #ff8a8a;
+
+    font-size: 13px;
+
+    margin-top: 5px;
+
+}
+
+
+/* =========================
+SUMMARY
+========================= */
+
+.cart-summary {
+
+    margin-top: 30px;
+
+    padding-top: 20px;
+
+    padding-bottom: 50px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+
+    text-align: right;
+
+}
+
+.cart-total {
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    color: white;
+
+}
+
+.cart-glass-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.cart-glass-container::-webkit-scrollbar-thumb {
+
+    background: rgba(45, 106, 79, 0.9);
+
+    border-radius: 10px;
+
+}
+
+.cart-glass-container::-webkit-scrollbar-track {
+
+    background: rgba(255, 255, 255, 0.05);
+
+}
+
+
+/* =========================
+CHECKOUT BUTTON
+========================= */
+
+.cart-checkout-btn {
+
+    margin-top: 10px;
+
+    padding: 12px 20px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #2d6a4f;
+
+    color: white;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+}
+
+.cart-checkout-btn:hover {
+
+    background: #1b4332;
+
+}
+
+.cart-checkout-btn:disabled {
+
+    background: #777;
+
+    cursor: not-allowed;
+
+}
+
+@keyframes slideInTop {
+
+    from {
+        transform: translateY(-40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+}

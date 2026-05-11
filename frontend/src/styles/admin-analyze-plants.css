@@ -1,0 +1,460 @@
+/* ===============================
+LAYOUT
+=============================== */
+
+.admin-analyze-layout {
+
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 240px 1fr;
+
+    gap: 25px;
+
+    height: calc(100vh - 240px);
+
+}
+
+
+/* ===============================
+SIDEBAR
+=============================== */
+
+.admin-analyze-sidebar {
+
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(14px);
+
+    border-radius: 14px;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    padding: 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+    height: fit-content;
+
+    animation: slideInLeft .7s ease;
+
+}
+
+.admin-analyze-sidebar-item {
+
+    padding: 14px;
+
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    text-align: center;
+
+    font-weight: 600;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+
+}
+
+.admin-analyze-sidebar-item:hover {
+
+    transform: translateY(-2px);
+
+}
+
+.admin-analyze-sidebar-item.active {
+
+    background: #2d6a4f;
+
+}
+
+
+/* ===============================
+MAIN PANEL
+=============================== */
+
+.admin-analyze-main {
+
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(14px);
+
+    border-radius: 14px;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    padding: 30px;
+
+    overflow-y: auto;
+
+}
+
+
+/* SCROLLBAR */
+
+.admin-analyze-main::-webkit-scrollbar {
+
+    width: 8px;
+
+}
+
+.admin-analyze-main::-webkit-scrollbar-thumb {
+
+    background: rgba(45, 106, 79, 0.9);
+
+    border-radius: 10px;
+
+}
+
+
+/* ===============================
+SECTION
+=============================== */
+
+.admin-analyze-section {
+
+    animation: slideInRight .7s ease;
+
+}
+
+
+/* ===============================
+TITLE
+=============================== */
+
+.admin-analyze-title {
+
+    color: white;
+
+    font-size: 24px;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* ===============================
+UPLOAD
+=============================== */
+
+.admin-analyze-upload {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+    width: 320px;
+
+}
+
+.admin-analyze-preview {
+
+    width: 200px;
+
+    border-radius: 10px;
+
+}
+
+.admin-analyze-btn {
+
+    padding: 10px;
+
+    border-radius: 6px;
+
+    border: none;
+
+    background: #2d6a4f;
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+.admin-analyze-btn:hover {
+
+    background: #1b4332;
+
+}
+
+
+/* ===============================
+PREDICTION GRID
+=============================== */
+
+.admin-prediction-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+
+    gap: 25px;
+
+}
+
+
+/* ===============================
+CARD
+=============================== */
+
+.admin-prediction-card {
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border-radius: 12px;
+
+    padding: 16px;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+}
+
+
+/* IMAGE */
+
+.admin-prediction-image {
+
+    width: 100%;
+
+    border-radius: 8px;
+
+}
+
+
+/* INFO */
+
+.admin-prediction-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 6px;
+
+    color: white;
+
+}
+
+
+/* USER INFO */
+
+.admin-user-info {
+
+    font-size: 13px;
+
+    color: rgba(255, 255, 255, 0.8);
+
+}
+
+.admin-user-info span {
+
+    font-weight: 600;
+
+}
+
+
+/* DISEASE */
+
+.admin-disease {
+
+    font-weight: 600;
+
+    font-size: 16px;
+
+}
+
+
+/* STATUS */
+
+.admin-status {
+
+    font-size: 14px;
+
+}
+
+
+/* CONFIDENCE */
+
+.admin-confidence {
+
+    font-size: 14px;
+
+}
+
+
+/* CONFIDENCE BAR */
+
+.confidence-bar {
+
+    width: 100%;
+
+    height: 8px;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    border-radius: 6px;
+
+    margin-top: 6px;
+
+    overflow: hidden;
+
+}
+
+.confidence-fill {
+
+    height: 100%;
+
+    border-radius: 6px;
+
+    transition: width .4s ease;
+
+}
+
+
+/* TREATMENT */
+
+.admin-treatment {
+
+    font-size: 13px;
+
+    color: rgba(255, 255, 255, 0.7);
+
+}
+
+
+/* ===============================
+CROPPER MODAL
+=============================== */
+
+.cropper-modal {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+
+}
+
+.cropper-container {
+
+    width: 500px;
+    height: 500px;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    backdrop-filter: blur(18px);
+
+    border-radius: 14px;
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+.cropper-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 12px 16px;
+
+}
+
+.cropper-btn {
+
+    padding: 6px 12px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+}
+
+.cropper-btn.crop {
+
+    background: #2d6a4f;
+
+    color: white;
+
+}
+
+.cropper-btn.cancel {
+
+    background: rgba(255, 255, 255, 0.3);
+
+    color: white;
+
+}
+
+.cropper-area {
+
+    flex: 1;
+
+    position: relative;
+
+}
+
+@keyframes slideInLeft {
+
+    from {
+        transform: translateX(-40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+}
+
+@keyframes slideInRight {
+
+    from {
+        transform: translateX(40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+}

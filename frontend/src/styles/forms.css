@@ -1,0 +1,1078 @@
+/* =====================================================
+   GLOBAL BACKGROUND SYSTEM
+   Background NEVER scrolls
+   ===================================================== */
+*{
+  overflow-y: hidden;
+}
+
+/* =====================================================
+   GLOBAL OVERLAY
+   ===================================================== */
+
+.page-overlay {
+
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100vh;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  z-index: -1;
+
+}
+
+/* =====================================================
+   GLOBAL FORM PAGES (NO SCROLL)
+   Home / Login / Register / Admin Login
+   ===================================================== */
+
+
+
+/* =====================================================
+   HOME PAGE CONTAINER (GLASS CARD)
+   ===================================================== */
+
+.home-container {
+
+  background: rgba(255, 255, 255, 0.10);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-radius: 12px;
+
+  padding: 50px 60px;
+
+  text-align: center;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+
+  max-width: 500px;
+
+}
+
+
+/* =====================================================
+   HOME TITLE
+   ===================================================== */
+
+.home-title {
+
+  font-size: 34px;
+
+  color: white;
+
+  margin-bottom: 12px;
+
+  font-weight: 600;
+
+}
+
+
+/* =====================================================
+   HOME SUBTITLE
+   ===================================================== */
+
+.home-subtitle {
+
+  font-size: 16px;
+
+  color: rgba(255, 255, 255, 0.85);
+
+  margin-bottom: 35px;
+
+}
+
+
+/* =====================================================
+   BUTTON GROUP
+   ===================================================== */
+
+.home-button-group {
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 15px;
+
+}
+
+
+/* =====================================================
+   CUSTOMER BUTTON
+   ===================================================== */
+
+.home-button-customer {
+
+  padding: 12px;
+
+  background: #2d6a4f;
+
+  border: none;
+
+  border-radius: 6px;
+
+  color: white;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+
+}
+
+.home-button-customer:hover {
+
+  background: #1b4332;
+
+  transform: translateY(-1px);
+
+}
+
+
+/* =====================================================
+   ADMIN BUTTON
+   ===================================================== */
+
+.home-button-admin {
+
+  padding: 12px;
+
+  background: #1d3557;
+
+  border: none;
+
+  border-radius: 6px;
+
+  color: white;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+
+}
+
+.home-button-admin:hover {
+
+  background: #14213d;
+
+  transform: translateY(-1px);
+
+}
+
+
+/* =====================================================
+   ===============================================
+   BELOW THIS: FORM SYSTEM (LOGIN / REGISTER)
+   We will extend this later
+   ===============================================
+   ===================================================== */
+
+
+/* FORM CONTAINER */
+
+.form-container {
+
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-radius: 12px;
+
+  padding: 40px 45px;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+
+  width: 340px;
+
+  text-align: center;
+
+  animation: slideInTop 0.7s ease;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+
+/* FORM TITLE */
+
+.form-title {
+
+  color: white;
+
+  margin-bottom: 20px;
+
+}
+
+
+/* FORM BOX */
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  width: 100%;
+  align-items: center;
+  /* centers inputs */
+}
+
+
+/* INPUT */
+
+.form-input {
+
+  padding: 10px;
+
+  border-radius: 6px;
+
+  border: none;
+
+  outline: none;
+
+}
+
+
+/* BUTTON */
+
+.form-button {
+
+  padding: 10px;
+
+  background: #2d6a4f;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+}
+
+.form-button:hover {
+
+  background: #1b4332;
+
+}
+
+/* =====================================================
+   PAGE CONTENT LAYER
+   ===================================================== */
+
+.page-content {
+
+  height: calc(100vh - 110px);
+  /* header + footer removed */
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====================================================
+   LOGIN / REGISTER FORM CARD
+   ===================================================== */
+
+.form-container {
+
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-radius: 12px;
+
+  padding: 40px 45px;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+
+  width: 340px;
+
+  text-align: center;
+}
+
+
+/* =====================================================
+   FORM TITLE
+   ===================================================== */
+
+.form-title {
+
+  color: white;
+
+  font-size: 26px;
+
+  margin-bottom: 25px;
+
+  font-weight: 600;
+}
+
+
+
+
+/* =====================================================
+   LABELS
+   ===================================================== */
+
+.form-label {
+  width: 100%;
+  max-width: 300px;
+
+  color: white;
+  font-size: 14px;
+
+  text-align: left;
+}
+
+
+/* =====================================================
+   INPUT FIELDS
+   ===================================================== */
+
+.form-input {
+
+  width: 100%;
+  max-width: 300px;
+
+  padding: 10px 12px;
+
+  border-radius: 6px;
+  border: none;
+  outline: none;
+
+  font-size: 14px;
+
+}
+
+
+/* =====================================================
+   LOGIN BUTTON
+   ===================================================== */
+
+.form-button {
+
+  margin-top: 10px;
+
+  padding: 10px;
+
+  background: #2d6a4f;
+
+  border: none;
+
+  border-radius: 6px;
+
+  color: white;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.form-button:hover {
+
+  background: #1b4332;
+
+}
+
+
+/* =====================================================
+   REGISTER TEXT
+   ===================================================== */
+
+.form-footer-text {
+
+  margin-top: 18px;
+
+  font-size: 14px;
+
+  color: rgba(255, 255, 255, 0.85);
+
+}
+
+
+/* =====================================================
+   REGISTER LINK
+   ===================================================== */
+
+.form-link {
+
+  color: #90dbb0;
+
+  text-decoration: none;
+
+  font-weight: 500;
+}
+
+.form-link:hover {
+
+  text-decoration: underline;
+
+}
+
+/* =====================================================
+   ADMIN LOGIN SUBTITLE
+   ===================================================== */
+
+.admin-subtitle {
+
+  color: rgba(255, 255, 255, 0.8);
+
+  font-size: 14px;
+
+  margin-top: -10px;
+  margin-bottom: 20px;
+
+}
+
+/* =====================================================
+   HOMEPAGE LAYOUT
+   ===================================================== */
+
+.home-layout {
+
+  height: calc(100vh - 110px);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 0 120px;
+
+}
+
+
+/* =====================================================
+   LEFT SIDE CONTENT
+   ===================================================== */
+
+.home-left {
+
+  max-width: 420px;
+
+}
+
+
+/* =====================================================
+   HOMEPAGE TITLE
+   ===================================================== */
+
+.home-title {
+
+  font-size: 48px;
+
+  color: white;
+
+  margin-bottom: 15px;
+
+}
+
+
+/* =====================================================
+   SUBTITLE
+   ===================================================== */
+
+.home-subtitle {
+
+  color: rgba(255, 255, 255, 0.85);
+
+  font-size: 18px;
+
+  margin-bottom: 35px;
+
+}
+
+
+/* =====================================================
+   BUTTON ROW
+   ===================================================== */
+
+.home-buttons {
+
+  display: flex;
+
+  gap: 15px;
+
+}
+
+
+/* REGISTER BUTTON */
+
+.home-register-btn {
+
+  padding: 12px 24px;
+
+  background: #2d6a4f;
+
+  border: none;
+
+  border-radius: 6px;
+
+  color: white;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+
+}
+
+.home-register-btn:hover {
+
+  background: #1b4332;
+
+}
+
+
+/* LOGIN BUTTON */
+
+.home-login-btn {
+
+  padding: 12px 24px;
+
+  background: #1d3557;
+
+  border: none;
+
+  border-radius: 6px;
+
+  color: white;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+
+}
+
+.home-login-btn:hover {
+
+  background: #14213d;
+
+}
+
+
+/* =====================================================
+   RIGHT SIDE INFO
+   ===================================================== */
+
+.home-right {
+
+  max-width: 500px;
+
+  color: white;
+
+}
+
+
+/* INFO TITLE */
+
+.home-info-title {
+
+  font-size: 30px;
+
+  margin-bottom: 20px;
+
+}
+
+
+/* INFO TEXT */
+
+.home-info-text {
+
+  font-size: 16px;
+
+  line-height: 1.6;
+
+  margin-bottom: 15px;
+
+  color: rgba(255, 255, 255, 0.9);
+
+}
+
+/* =====================================================
+   HOMEPAGE GRID LAYOUT (15 25 20 25 15)
+   ===================================================== */
+
+.home-grid {
+
+  height: calc(100vh - 110px);
+
+  display: grid;
+
+  grid-template-columns: 15% 25% 20% 25% 15%;
+
+  align-items: center;
+
+}
+
+
+
+
+/* =====================================================
+   RIGHT CONTAINER
+   ===================================================== */
+
+.home-right {
+
+  grid-column: 4;
+
+  color: white;
+
+  animation: fadeInRight 1s ease;
+
+}
+
+
+/* =====================================================
+   HOMEPAGE TITLE
+   ===================================================== */
+
+.home-title {
+
+  font-size: 40px;
+
+  color: white;
+
+  margin-bottom: 10px;
+
+}
+
+
+/* =====================================================
+   SUBTITLE
+   ===================================================== */
+
+.home-subtitle {
+
+  color: rgba(255, 255, 255, 0.9);
+
+  margin-bottom: 30px;
+
+  font-size: 17px;
+
+}
+
+
+/* =====================================================
+   BUTTON ROW
+   ===================================================== */
+
+.home-buttons {
+
+  display: flex;
+
+  gap: 15px;
+
+}
+
+
+/* REGISTER BUTTON */
+
+.home-register-btn {
+
+  padding: 12px 22px;
+
+  background: #2d6a4f;
+
+  border: none;
+
+  border-radius: 6px;
+
+  color: white;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+
+}
+
+.home-register-btn:hover {
+
+  background: #1b4332;
+
+  transform: translateY(-2px);
+
+}
+
+
+/* LOGIN BUTTON */
+
+.home-login-btn {
+
+  padding: 12px 22px;
+
+  background: #1d3557;
+
+  border: none;
+
+  border-radius: 6px;
+
+  color: white;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+
+}
+
+.home-login-btn:hover {
+
+  background: #14213d;
+
+  transform: translateY(-2px);
+
+}
+
+
+/* =====================================================
+   INFO TEXT
+   ===================================================== */
+
+.home-info-title {
+
+  font-size: 30px;
+
+  margin-bottom: 18px;
+
+}
+
+.home-info-text {
+
+  font-size: 16px;
+
+  line-height: 1.6;
+
+  margin-bottom: 15px;
+
+  color: rgba(255, 255, 255, 0.9);
+
+}
+
+
+/* =====================================================
+   ANIMATIONS
+   ===================================================== */
+
+@keyframes slideInLeft {
+
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+}
+
+@keyframes fadeInRight {
+
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+}
+
+/* =====================================================
+   HOMEPAGE GRID LAYOUT (15 25 20 25 15)
+   ===================================================== */
+
+.home-grid {
+
+  height: calc(100vh - 110px);
+
+  display: grid;
+
+  grid-template-columns: 15% 25% 20% 25% 15%;
+
+  align-items: center;
+
+}
+
+
+/* =====================================================
+   LEFT CONTAINER
+   ===================================================== */
+
+.home-left {
+
+  grid-column: 2;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: calc(100vh - 110px);
+
+}
+
+
+/* =====================================================
+   GLASS BOX
+   ===================================================== */
+
+.home-glass {
+
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(12px);
+
+  border-radius: 12px;
+
+  padding: 45px;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+
+  animation: slideInLeft 0.8s cubic-bezier(.22, .61, .36, 1);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+}
+
+
+/* =====================================================
+   RIGHT CONTAINER
+   ===================================================== */
+
+.home-right {
+
+  grid-column: 4;
+
+  color: white;
+
+  animation: fadeInRight 1s ease;
+
+}
+
+
+/* =====================================================
+   HOMEPAGE TITLE
+   ===================================================== */
+
+.home-title {
+
+  font-size: 40px;
+
+  color: white;
+
+  margin-bottom: 10px;
+
+}
+
+
+/* =====================================================
+   SUBTITLE
+   ===================================================== */
+
+.home-subtitle {
+
+  color: rgba(255, 255, 255, 0.9);
+
+  margin-bottom: 30px;
+
+  font-size: 17px;
+
+}
+
+
+/* =====================================================
+   BUTTON ROW
+   ===================================================== */
+
+.home-buttons {
+
+  display: flex;
+
+  gap: 15px;
+
+}
+
+
+/* REGISTER BUTTON */
+
+.home-register-btn {
+
+  padding: 12px 22px;
+
+  background: #2d6a4f;
+
+  border: none;
+
+  border-radius: 6px;
+
+  color: white;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+
+}
+
+.home-register-btn:hover {
+
+  background: #1b4332;
+
+  transform: translateY(-2px);
+
+}
+
+
+/* LOGIN BUTTON */
+
+.home-login-btn {
+
+  padding: 12px 22px;
+
+  background: #1d3557;
+
+  border: none;
+
+  border-radius: 6px;
+
+  color: white;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+
+}
+
+.home-login-btn:hover {
+
+  background: #14213d;
+
+  transform: translateY(-2px);
+
+}
+
+
+/* =====================================================
+   INFO TEXT
+   ===================================================== */
+
+.home-info-title {
+
+  font-size: 30px;
+
+  margin-bottom: 18px;
+
+}
+
+.home-info-text {
+
+  font-size: 16px;
+
+  line-height: 1.6;
+
+  margin-bottom: 15px;
+
+  color: rgba(255, 255, 255, 0.9);
+
+}
+
+
+/* =====================================================
+   ANIMATIONS
+   ===================================================== */
+
+@keyframes slideInLeft {
+
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+}
+
+@keyframes slideInTop {
+
+  from {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+@keyframes fadeInRight {
+
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+}

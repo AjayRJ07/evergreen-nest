@@ -1,0 +1,170 @@
+/* =====================================================
+   GLOBAL HEADER BASE (Reduced height to ~75%)
+   ===================================================== */
+
+.header-public,
+.header-admin,
+.header-customer {
+
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px 30px;
+  /* reduced from 16px 40px */
+
+  box-sizing: border-box;
+
+  color: white;
+
+  background: rgba(45, 106, 79, 0.6);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+
+/* =====================================================
+   HEADER TITLES / LOGO
+   ===================================================== */
+
+.header-logo,
+.header-admin-title,
+.header-customer-title {
+
+  font-size: 18px;
+  /* reduced from 22px */
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* =====================================================
+   HEADER BRAND (LOGO + TITLE)
+   ===================================================== */
+
+.header-brand {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+}
+
+
+/* LOGO IMAGE */
+
+.header-logo-img {
+
+  height: 35px;
+  width: 35px;
+
+  object-fit: contain;
+
+
+
+}
+
+
+/* TEXT NEXT TO LOGO */
+
+.header-logo-text {
+
+  font-size: 18px;
+
+  font-weight: 600;
+
+  color: white;
+
+}
+
+
+/* =====================================================
+   NAVIGATION CONTAINERS
+   ===================================================== */
+
+.header-nav,
+.header-admin-nav,
+.header-customer-nav {
+
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+  /* reduced from 22px */
+
+  flex-wrap: wrap;
+}
+
+
+/* =====================================================
+   NAVIGATION LINKS
+   ===================================================== */
+
+.header-link {
+
+  text-decoration: none;
+  color: white;
+
+  padding: 6px 14px;
+  /* bigger click area */
+
+  border-radius: 6px;
+
+  font-size: 14px;
+  /* slightly larger text */
+
+  transition: all 0.2s ease;
+}
+
+.header-link:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateY(-1px);
+}
+
+
+/* ACTIVE LINK */
+
+.header-link.active {
+  background: rgba(255, 255, 255, 0.85);
+  color: #1b4332;
+  font-weight: 600;
+}
+
+
+/* =====================================================
+   LOGOUT BUTTON
+   ===================================================== */
+
+.header-logout-button {
+
+  background: #e63946;
+
+  border: none;
+
+  color: white;
+
+  padding: 6px 16px;
+  /* larger */
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+
+  transition: background 0.2s ease;
+}
+
+.header-logout-button:hover {
+  background: #c1121f;
+}
+

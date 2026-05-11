@@ -1,0 +1,845 @@
+/* =======================================
+PAGE WRAPPER
+======================================= */
+
+.admin-plants-page {
+
+    width: 100%;
+
+}
+
+
+/* =======================================
+LAYOUT
+======================================= */
+
+.admin-plants-layout {
+
+    display: grid;
+
+    grid-template-columns: 240px 1fr;
+
+    gap: 25px;
+
+    width: 100%;
+
+}
+
+
+/* =======================================
+SIDEBAR
+======================================= */
+
+.admin-plants-sidebar {
+
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(14px);
+
+    border-radius: 14px;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+
+    height: fit-content;
+
+    animation: slideInLeft .7s ease;
+
+
+}
+
+
+/* SIDEBAR BUTTON */
+
+.admin-plants-sidebar-item {
+
+    padding: 14px;
+
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    text-align: center;
+
+    font-weight: 600;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+
+}
+
+.admin-plants-sidebar-item:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+
+}
+
+.admin-plants-sidebar-item.active {
+
+    background: #2d6a4f;
+
+}
+
+
+/* =======================================
+RIGHT PANEL (MAIN GLASS)
+======================================= */
+
+.admin-plants-glass {
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 650px;
+    height: 75vh;
+
+    animation: slideInRight .7s ease;
+
+}
+
+
+/* =======================================
+MAIN PANEL
+======================================= */
+
+.admin-plants-main {
+
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+
+}
+
+
+/* =======================================
+TITLE
+======================================= */
+
+.admin-plants-title {
+
+    color: white;
+
+    font-size: 26px;
+
+    margin-bottom: 20px;
+
+    flex-shrink: 0;
+
+}
+
+
+/* =======================================
+CONTROLS
+======================================= */
+
+.inventory-controls {
+
+    display: flex;
+
+    gap: 15px;
+
+    margin-bottom: 20px;
+
+}
+
+.inventory-controls input,
+.inventory-controls select {
+
+    padding: 10px 12px;
+
+    border-radius: 6px;
+
+    border: none;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    color: rgba(0, 0, 0, 0.644);
+
+    min-width: 200px;
+
+}
+
+.inventory-controls input::placeholder {
+
+    color: rgba(255, 255, 255, 0.7);
+
+}
+
+
+/* =======================================
+TABLE WRAPPER
+======================================= */
+
+.inventory-table-wrapper {
+
+    flex: 1;
+
+    overflow-y: auto;
+
+    padding-right: 8px;
+
+    padding-bottom: 20px;
+
+}
+
+
+/* =======================================
+TABLE
+======================================= */
+
+.inventory-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    color: white;
+
+    table-layout: auto;
+
+}
+
+
+/* HEADER */
+
+.inventory-table thead {
+
+    position: sticky;
+
+    top: 0;
+
+    backdrop-filter: blur(10px);
+
+    background: rgba(45, 106, 79, 0.9);
+
+    z-index: 2;
+
+}
+
+.inventory-table th {
+
+    padding: 12px;
+
+    text-align: left;
+
+    font-size: 14px;
+
+}
+
+
+/* BODY */
+
+.inventory-table td {
+
+    padding: 12px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+    font-size: 14px;
+
+}
+
+.inventory-table tr:hover {
+
+    background: rgba(255, 255, 255, 0.05);
+
+}
+
+
+/* =======================================
+DESCRIPTION
+======================================= */
+
+.plant-desc {
+
+    max-width: 300px;
+
+    word-break: break-word;
+
+}
+
+
+/* =======================================
+IMAGE
+======================================= */
+
+.inventory-thumb {
+
+    width: 50px;
+    height: 50px;
+
+    object-fit: cover;
+
+    border-radius: 6px;
+
+}
+
+
+/* =======================================
+STOCK BADGE
+======================================= */
+
+.stock-badge {
+
+    padding: 4px 10px;
+
+    border-radius: 12px;
+
+    font-weight: 600;
+
+}
+
+.stock-badge.in {
+
+    background: #2e7d3233;
+
+    color: #7ef0a3;
+
+}
+
+.stock-badge.out {
+
+    background: #d32f2f33;
+
+    color: #ff8f8f;
+
+}
+
+.stock-badge.low {
+
+    background: #d3862f33;
+
+    color: #ffd28f;
+
+}
+
+
+/* =======================================
+TABLE ACTIONS
+======================================= */
+
+.inventory-actions {
+
+    display: flex;
+
+    gap: 8px;
+
+}
+
+
+/* EDIT */
+
+.inventory-edit {
+
+    padding: 6px 12px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #1976d2;
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+.inventory-edit:hover {
+
+    background: #0f5ea6;
+
+}
+
+
+/* DELETE */
+
+.inventory-delete {
+
+    padding: 6px 12px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #c0392b;
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+.inventory-delete:hover {
+
+    background: #962d22;
+
+}
+
+
+/* =======================================
+ADD PLANT FORM
+======================================= */
+
+.admin-plant-form {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+
+    max-width: 420px;
+
+    padding-bottom: 40px;
+
+    flex-shrink: 0;
+
+}
+
+.admin-plant-form input,
+.admin-plant-form textarea,
+.admin-plant-form select {
+
+    padding: 10px;
+
+    border-radius: 6px;
+
+    border: none;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    color: rgba(0, 0, 0, 0.644);
+
+}
+
+.admin-plant-form textarea {
+
+    resize: none;
+
+}
+
+.admin-plant-form button {
+
+    margin-top: 10px;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #2d6a4f;
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+.admin-plant-form button:hover {
+
+    background: #1b4332;
+
+}
+
+
+/* =======================================
+IMAGE PREVIEW
+======================================= */
+
+.admin-plant-preview {
+
+    width: 180px;
+
+    height: 180px;
+
+    border-radius: 10px;
+
+    margin-top: 10px;
+
+    object-fit: cover;
+
+}
+
+
+/* =======================================
+EDIT MODAL
+======================================= */
+
+/* =======================================
+EDIT MODAL
+======================================= */
+
+.edit-modal {
+
+    position: fixed;
+
+    inset: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    background: rgba(0, 0, 0, 0.65);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 2000;
+
+}
+
+/* Modal box */
+
+.edit-box {
+
+    width: 420px;
+
+    max-height: 85vh;
+    overflow-y: auto;
+
+    padding: 25px;
+
+    border-radius: 14px;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    backdrop-filter: blur(16px);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+    color: white;
+
+}
+
+.edit-box input,
+.edit-box select,
+.edit-box textarea {
+
+    padding: 9px;
+
+    border-radius: 6px;
+
+    border: none;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    color: rgba(0, 0, 0, 0.644);
+
+}
+
+
+/* =======================================
+EDIT ACTIONS
+======================================= */
+
+.edit-actions {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-top: 10px;
+
+}
+
+.edit-actions button {
+
+    padding: 8px 14px;
+
+    border-radius: 6px;
+
+    border: none;
+
+    cursor: pointer;
+
+}
+
+.edit-actions button:first-child {
+
+    background: #2d6a4f;
+
+    color: white;
+
+}
+
+.edit-actions button:last-child {
+
+    background: #555;
+
+    color: white;
+
+}
+
+
+/* =======================================
+CROPPER MODAL
+======================================= */
+
+.cropper-modal {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.75);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 3000;
+
+}
+
+.cropper-container {
+
+    width: 520px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(18px);
+
+    border-radius: 14px;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    padding: 20px;
+
+}
+
+.cropper-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+}
+
+.cropper-area {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 320px;
+
+    margin-top: 15px;
+
+}
+
+.cropper-footer {
+
+    margin-top: 15px;
+
+}
+
+
+/* =======================================
+ZOOM CONTROLS
+======================================= */
+
+.zoom-controls {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+.zoom-controls button {
+
+    padding: 6px 10px;
+
+    border-radius: 6px;
+
+    border: none;
+
+    cursor: pointer;
+
+    overflow: hidden;
+
+}
+
+.zoom-controls input {
+
+    width: 100%;
+
+}
+
+
+/* =======================================
+SCROLLBAR
+======================================= */
+
+.inventory-table-wrapper::-webkit-scrollbar {
+
+    width: 8px;
+
+}
+
+.inventory-table-wrapper::-webkit-scrollbar-thumb {
+
+    background: #2D6A4F;
+
+    border-radius: 10px;
+
+}
+
+.inventory-table-wrapper::-webkit-scrollbar-track {
+
+    background: transparent;
+
+}
+
+/* =======================================
+PAGE WRAPPER (same as report page)
+======================================= */
+
+.page-wrapper {
+    padding: 40px;
+    min-height: 100vh;
+}
+
+.admin-inventory-panel {
+
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+
+    animation: slideInRight .7s ease;
+
+}
+
+.admin-add-plant {
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    min-height: 0;
+
+    overflow-y: auto;
+
+    padding: 10px 10px 30px 0;
+
+    animation: slideInRight .7s ease;
+
+}
+
+.admin-plant-form label {
+
+    color: white;
+
+    font-size: 14px;
+
+    margin: 4px;
+
+
+}
+
+.admin-add-plant::-webkit-scrollbar {
+
+    width: 8px;
+
+}
+
+.admin-add-plant::-webkit-scrollbar-thumb {
+
+    background: #2d6a4f;
+
+    border-radius: 10px;
+
+}
+
+.admin-add-plant::-webkit-scrollbar-track {
+
+    background: transparent;
+
+}
+
+.admin-add-plant .admin-plants-title {
+
+    margin-bottom: 20px;
+
+}
+
+
+@keyframes slideInLeft {
+
+    from {
+        transform: translateX(-40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+}
+
+@keyframes slideInRight {
+
+    from {
+        transform: translateX(40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+}
+
+
+@keyframes slideInTop {
+
+    from {
+        transform: translateY(-40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+}

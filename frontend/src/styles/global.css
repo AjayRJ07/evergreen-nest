@@ -1,0 +1,73 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.app-layout {
+  min-height: 100vh;
+  position: relative;
+}
+
+.main-content {
+
+  flex: 1;
+
+  padding-top: 70px;
+  /* header space */
+  padding-bottom: 120px;
+  /* footer space */
+
+  position: relative;
+
+  box-sizing: border-box;
+
+}
+
+.page-body {
+
+  min-height: 100vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+}
+
+.page-background {
+
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100vh;
+
+  background-size: cover;
+  background-position: center;
+
+  z-index: -2;
+
+}
+
+
+.public-bg {
+  background-image: url("/backgrounds/homebg.jpg");
+}
+
+
+.customer-bg {
+  background-image: url("/backgrounds/customerbg.jpg");
+}
+
+
+.admin-bg {
+  background-image: url("/backgrounds/adminbg.jpg");
+}

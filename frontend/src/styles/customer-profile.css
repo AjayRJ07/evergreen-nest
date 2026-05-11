@@ -1,0 +1,272 @@
+/* ===============================
+PROFILE CARD CENTERING
+=============================== */
+
+.profile-glass-card {
+
+  width: 320px;
+
+  margin: auto;
+
+  padding: 35px;
+
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(12px);
+  
+  animation: slideInTop .7s ease;
+
+  border: 1px solid rgba(255, 255, 255, 0.30);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  text-align: center;
+
+}
+
+
+/* ===============================
+AVATAR
+=============================== */
+
+.profile-avatar {
+
+  width: 100px;
+  height: 100px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  margin-bottom: 15px;
+
+  border: 3px solid rgba(255, 255, 255, 0.3);
+
+}
+
+
+/* ===============================
+NAME
+=============================== */
+
+.profile-name {
+
+  font-size: 22px;
+
+  font-weight: 600;
+
+  color: white;
+
+}
+
+
+/* ===============================
+EMAIL
+=============================== */
+
+.profile-email {
+
+  color: rgba(255, 255, 255, 0.7);
+
+  margin-bottom: 20px;
+
+}
+
+
+/* ===============================
+BUTTON
+=============================== */
+
+.profile-password-btn {
+
+  padding: 10px 16px;
+
+  border: none;
+
+  border-radius: 6px;
+
+  background: #2d6a4f;
+
+  color: white;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+
+}
+
+.profile-password-btn:hover {
+
+  background: #1b4332;
+
+}
+
+
+/* ===============================
+MODAL OVERLAY
+=============================== */
+
+.profile-modal-overlay {
+
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  backdrop-filter: blur(12px);
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  z-index: 9999;
+
+  animation: slideInTop .7s ease;
+
+}
+
+
+/* ===============================
+MODAL
+=============================== */
+
+.profile-modal {
+
+  width: 320px;
+
+  padding: 25px;
+
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.12);
+
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+  color: white;
+
+}
+
+.profile-modal h3 {
+
+  text-align: center;
+
+  margin-bottom: 10px;
+
+}
+
+
+/* ===============================
+INPUTS
+=============================== */
+
+.profile-modal input {
+
+  padding: 10px;
+
+  border-radius: 6px;
+
+  border: none;
+
+  background: rgba(255, 255, 255, 0.15);
+
+  color: white;
+
+}
+
+.profile-modal input::placeholder {
+
+  color: rgba(255, 255, 255, 0.7);
+
+}
+
+
+/* ===============================
+MODAL BUTTONS
+=============================== */
+
+.profile-modal-actions {
+
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 10px;
+
+}
+
+.profile-cancel-btn {
+
+  padding: 8px 14px;
+
+  border: none;
+
+  border-radius: 6px;
+
+  background: rgba(255, 255, 255, 0.25);
+
+  color: white;
+
+  cursor: pointer;
+
+}
+
+.profile-update-btn {
+
+  padding: 8px 14px;
+
+  border: none;
+
+  border-radius: 6px;
+
+  background: #2d6a4f;
+
+  color: white;
+
+  cursor: pointer;
+
+}
+
+.profile-update-btn:hover {
+
+  background: #1b4332;
+
+}
+
+
+
+
+@keyframes slideInTop {
+
+  from {
+    transform: translateY(-40px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+}

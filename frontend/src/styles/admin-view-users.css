@@ -1,0 +1,538 @@
+/* ==================================
+ADMIN USERS PAGE CONTAINER
+================================== */
+
+.admin-users-page {
+
+    padding: 40px;
+
+    display: flex;
+    justify-content: center;
+
+}
+
+
+/* ==================================
+GLASS CONTAINER
+================================== */
+
+.admin-users-glass {
+
+    width: 100%;
+    max-width: 1200px;
+
+    padding: 35px;
+
+    border-radius: 14px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(14px);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+
+    animation: slideInTop .7s ease;
+
+    overflow-y: auto;
+
+}
+
+
+/* ==================================
+TITLE
+================================== */
+
+.admin-users-title {
+
+    font-size: 26px;
+
+    color: white;
+
+    margin-bottom: 18px;
+
+}
+
+
+/* ==================================
+SEARCH BAR
+================================== */
+
+.admin-users-search {
+
+    width: 280px;
+
+    padding: 10px;
+
+    border-radius: 6px;
+
+    border: none;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    color: white;
+
+    margin-bottom: 20px;
+
+}
+
+.admin-users-search::placeholder {
+
+    color: rgba(255, 255, 255, 0.7);
+
+}
+
+
+/* ==================================
+TABLE WRAPPER (SCROLL)
+================================== */
+
+.admin-users-table-wrapper {
+
+    max-height: 420px;
+
+    overflow-y: auto;
+
+}
+
+
+/* ==================================
+TABLE
+================================== */
+
+.admin-users-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    color: white;
+
+}
+
+
+/* HEADER */
+
+.admin-users-table thead {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 2;
+
+    backdrop-filter: blur(10px);
+
+    background: rgba(45, 106, 79, 0.85);
+
+}
+
+.admin-users-table th {
+
+    padding: 12px;
+
+    text-align: left;
+
+    font-size: 14px;
+
+}
+
+
+/* BODY */
+
+.admin-users-table td {
+
+    padding: 10px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+    font-size: 14px;
+
+}
+
+
+/* ROW HOVER */
+
+.admin-users-table tr:hover {
+
+    background: rgba(255, 255, 255, 0.05);
+
+}
+
+
+/* ==================================
+STATUS BADGES
+================================== */
+
+.user-status {
+
+    padding: 5px 12px;
+
+    border-radius: 12px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+.user-status.active {
+
+    background: rgba(46, 125, 50, 0.2);
+
+    color: #7ef0a3;
+
+}
+
+.user-status.disabled {
+
+    background: rgba(211, 47, 47, 0.2);
+
+    color: #ff8f8f;
+
+}
+
+
+/* ==================================
+MANAGE BUTTON
+================================== */
+
+.user-manage-btn {
+
+    padding: 6px 12px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #2d6a4f;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+}
+
+.user-manage-btn:hover {
+
+    background: #1b4332;
+
+}
+
+
+/* ==================================
+SCROLLBAR
+================================== */
+
+.admin-users-table-wrapper::-webkit-scrollbar {
+
+    width: 8px;
+
+}
+
+.admin-users-table-wrapper::-webkit-scrollbar-thumb {
+
+    background: rgba(255, 255, 255, 0.25);
+
+    border-radius: 10px;
+
+}
+
+.admin-users-table-wrapper::-webkit-scrollbar-track {
+
+    background: transparent;
+
+}
+
+
+/* ==================================
+MODAL BACKGROUND
+================================== */
+
+.user-modal {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.55);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 2000;
+
+}
+
+
+/* ==================================
+MODAL BOX
+================================== */
+
+.user-modal-box {
+
+    width: 850px;
+
+    max-height: 80vh;
+
+    overflow-y: auto;
+
+    padding: 30px;
+
+    border-radius: 14px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(16px);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    color: white;
+
+}
+
+
+/* ==================================
+USER INFO
+================================== */
+
+.user-controls {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+
+}
+
+.user-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+/* ==================================
+ENABLE / DISABLE BUTTONS
+================================== */
+
+.user-disable {
+
+    background: #c0392b;
+
+    border: none;
+
+    padding: 8px 14px;
+
+    border-radius: 6px;
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+.user-enable {
+
+    background: #2d6a4f;
+
+    border: none;
+
+    padding: 8px 14px;
+
+    border-radius: 6px;
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+
+/* ==================================
+ORDERS GRID
+================================== */
+
+.user-orders-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+
+}
+
+
+/* ==================================
+ORDER CARD
+================================== */
+
+.order-card {
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border-radius: 10px;
+
+    padding: 18px;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+}
+
+
+/* HEADER */
+
+.order-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 12px;
+
+    font-weight: 600;
+
+}
+
+
+/* ITEMS */
+
+.order-items {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+}
+
+
+/* ORDER ITEM */
+
+.order-item {
+
+    display: grid;
+
+    grid-template-columns: 1fr auto auto;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+
+/* LEFT SECTION */
+
+.order-item-left {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+.order-item-thumb {
+
+    width: 40px;
+
+    height: 40px;
+
+    object-fit: cover;
+
+    border-radius: 6px;
+
+}
+
+
+/* PRICE */
+
+.order-item-price {
+
+    color: #7ef0a3;
+
+    font-weight: 600;
+
+}
+
+
+/* ==================================
+ORDER CONTROLS
+================================== */
+
+.order-controls {
+
+    margin-top: 12px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+.order-controls select {
+
+    padding: 6px 8px;
+
+    border-radius: 6px;
+
+    border: none;
+
+}
+
+
+/* ==================================
+MODAL CLOSE
+================================== */
+
+.modal-close {
+
+    margin-top: 20px;
+
+    padding: 8px 18px;
+
+    border: none;
+
+    background: #444;
+
+    color: white;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+}
+
+@keyframes slideInTop {
+
+    from {
+        transform: translateY(-40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+}

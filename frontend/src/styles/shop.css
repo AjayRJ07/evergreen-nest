@@ -1,0 +1,688 @@
+/* ======================================
+LAYOUT
+====================================== */
+
+.shop-layout {
+
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 320px 1fr;
+
+    gap: 30px;
+
+    align-items: stretch;
+
+}
+
+
+/* ======================================
+SIDEBAR
+====================================== */
+
+
+.shop-sidebar {
+
+    min-height: 520px;
+
+    max-height: calc(100vh - 220px);
+
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(14px);
+
+    border-radius: 14px;
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    padding: 25px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+
+    animation: slideInLeft .7s ease;
+
+}
+
+.shop-sidebar-title {
+
+    font-size: 20px;
+
+    font-weight: 600;
+
+    color: white;
+
+}
+
+
+/* ======================================
+CATEGORY TILE
+====================================== */
+
+.shop-category {
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border-radius: 10px;
+
+    padding: 14px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 10px;
+
+    cursor: pointer;
+
+    transition: .25s;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+}
+
+.shop-category img {
+
+    width: 60px;
+
+    height: 60px;
+
+    object-fit: contain;
+
+}
+
+
+.shop-category span {
+
+    font-weight: 600;
+
+    color: white;
+
+}
+
+.shop-category:hover {
+
+    transform: translateY(-3px);
+
+}
+
+.shop-category.active {
+
+    background: rgba(45, 106, 79, 0.9);
+
+}
+
+
+/* ======================================
+MAIN SHOP PANEL
+====================================== */
+
+.shop-main {
+
+    min-height: 520px;
+
+    max-height: calc(100vh - 220px);
+
+    overflow-y: auto;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(14px);
+
+    border-radius: 14px;
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    padding: 25px;
+
+    overflow-y: auto;
+
+    animation: slideInTop .7s ease;
+
+}
+
+.shop-main::-webkit-scrollbar {
+    width: 8px;
+}
+
+.shop-main::-webkit-scrollbar-thumb {
+    background: rgba(45, 106, 79, 0.8);
+    border-radius: 10px;
+}
+
+
+/* ======================================
+GRID
+====================================== */
+
+.shop-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+
+    gap: 25px;
+
+    animation: slideInTop .7s ease;
+
+
+
+}
+
+
+/* ======================================
+PLANT CARD
+====================================== */
+
+.plant-card {
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border-radius: 12px;
+
+    padding: 18px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    transition: .25s;
+    margin-top: 5px;
+
+}
+
+.plant-card:hover {
+
+    transform: translateY(-4px);
+
+}
+
+
+/* ======================================
+IMAGE
+====================================== */
+
+.plant-image {
+
+    width: 120px;
+
+    height: 120px;
+
+    margin: 0 auto;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+
+}
+
+.category-image {
+    width: 120px;
+
+    height: 120px;
+
+    margin: 0 auto;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+}
+
+
+/* ======================================
+INFO
+====================================== */
+
+.plant-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-top: 10px;
+
+}
+
+.plant-name {
+
+    text-align: center;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    color: white;
+
+}
+
+.plant-meta {
+
+    display: flex;
+
+    justify-content: space-between;
+
+}
+
+.plant-price {
+
+    font-weight: 700;
+
+    color: #9be3b5;
+
+}
+
+.plant-stock {
+
+    font-size: 12px;
+
+    padding: 4px 8px;
+
+    border-radius: 12px;
+
+}
+
+.plant-stock.in {
+
+    background: rgba(46, 125, 50, .2);
+
+    color: #8fe2b1;
+
+}
+
+.plant-stock.out {
+
+    background: rgba(211, 47, 47, .2);
+
+    color: #ff8a8a;
+
+}
+
+.plant-stock.low {
+
+    background: #d3862f33;
+    color: #ffd28f;
+
+}
+
+
+
+/* ======================================
+ADD BUTTON
+====================================== */
+
+.plant-add-btn {
+
+    margin-top: 6px;
+
+    padding: 8px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #2d6a4f;
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+.plant-add-btn:hover {
+
+    background: #1b4332;
+
+}
+
+.plant-add-btn:disabled {
+
+    background: #888;
+
+}
+
+
+/* ======================================
+FLOATING CART
+====================================== */
+
+.floating-cart {
+
+    position: fixed;
+
+    bottom: 190px;
+
+    right: 30px;
+
+    background: #2d6a4f;
+
+    color: white;
+
+    padding: 14px 18px;
+
+    border-radius: 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+
+    z-index: 500;
+
+    cursor: pointer;
+
+    animation: slideInRight .7s ease;
+
+}
+
+.cart-count {
+
+    background: white;
+
+    color: #2d6a4f;
+
+    border-radius: 50%;
+
+    padding: 4px 8px;
+
+    font-weight: 600;
+
+}
+
+/* ======================================
+CART POPUP OVERLAY
+====================================== */
+
+.cart-popup {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+    /* above all page elements */
+
+    backdrop-filter: blur(4px);
+
+    animation: popupFade 0.25s ease;
+
+}
+
+
+/* ======================================
+POPUP BOX
+====================================== */
+
+.cart-popup-box {
+
+    width: 300px;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+
+    border-radius: 14px;
+
+    padding: 26px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 16px;
+
+    color: white;
+
+    box-shadow:
+        0 14px 40px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+
+}
+
+
+/* ======================================
+TEXT
+====================================== */
+
+.cart-popup-box h3 {
+
+    font-size: 20px;
+
+    font-weight: 600;
+
+    text-align: center;
+
+}
+
+.popup-stock {
+
+    font-size: 14px;
+
+    color: rgba(255, 255, 255, 0.8);
+
+    text-align: center;
+
+}
+
+
+/* ======================================
+QUANTITY SELECTOR
+====================================== */
+
+.quantity-selector {
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 14px;
+
+}
+
+.quantity-selector button {
+
+    width: 34px;
+    height: 34px;
+
+    border: none;
+
+    background: #2d6a4f;
+
+    color: white;
+
+    border-radius: 8px;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+}
+
+.quantity-selector button:hover {
+
+    background: #1b4332;
+
+}
+
+.quantity-selector span {
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    min-width: 26px;
+
+    text-align: center;
+
+}
+
+
+/* ======================================
+BUTTONS
+====================================== */
+
+.popup-buttons {
+
+    display: flex;
+
+    gap: 10px;
+
+}
+
+.popup-buttons button {
+
+    flex: 1;
+
+    padding: 10px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+}
+
+
+/* ADD BUTTON */
+
+.popup-buttons button:first-child {
+
+    background: #2d6a4f;
+
+    color: white;
+
+}
+
+.popup-buttons button:first-child:hover {
+
+    background: #1b4332;
+
+}
+
+
+/* CANCEL BUTTON */
+
+.popup-buttons button:last-child {
+
+    background: rgba(255, 255, 255, 0.25);
+
+    color: white;
+
+}
+
+.popup-buttons button:last-child:hover {
+
+    background: rgba(255, 255, 255, 0.35);
+
+}
+
+
+/* ======================================
+ANIMATION
+====================================== */
+
+@keyframes popupFade {
+
+    from {
+
+        opacity: 0;
+        transform: scale(0.9);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: scale(1);
+
+    }
+
+}
+
+.page-content {
+
+    width: 100%;
+
+    display: flex;
+
+    align-items: stretch;
+
+    padding: 30px;
+
+    box-sizing: border-box;
+
+}
+
+@keyframes slideInTop {
+
+    from {
+        transform: translateY(-40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+}
+
+@keyframes slideInLeft {
+
+    from {
+        transform: translateX(-40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+}
+
+@keyframes slideInRight {
+
+    from {
+        transform: translateX(40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+}

@@ -1,0 +1,61 @@
+/* HOME CONTAINER */
+
+.home-container {
+  padding: 40px;
+  text-align: center;
+}
+
+/* TITLE */
+
+.home-title {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+/* SUBTITLE */
+
+.home-subtitle {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* BUTTON GROUP */
+
+.home-button-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* BUTTONS */
+
+.home-button-customer,
+.home-button-admin {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+/* CUSTOMER BUTTON */
+
+.home-button-customer {
+  background-color: #40916c;
+}
+
+.home-button-customer:hover {
+  background-color: #2d6a4f;
+}
+
+/* ADMIN BUTTON */
+
+.home-button-admin {
+  background-color: #1b4332;
+}
+
+.home-button-admin:hover {
+  background-color: #081c15;
+}

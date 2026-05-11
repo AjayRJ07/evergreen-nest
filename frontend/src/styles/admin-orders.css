@@ -1,0 +1,283 @@
+/* =======================================
+PAGE
+======================================= */
+
+.admin-orders-page {
+    width: 100%;
+}
+
+
+/* =======================================
+GLASS CONTAINER
+======================================= */
+
+.admin-orders-glass {
+
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(14px);
+
+    border-radius: 14px;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 650px;
+
+    height: 75vh;
+
+}
+
+
+/* =======================================
+MAIN
+======================================= */
+
+.admin-orders-main {
+
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+
+    margin-bottom: 15px;
+
+    animation: slideInTop .7s ease;
+
+
+}
+
+
+/* =======================================
+TITLE
+======================================= */
+
+.admin-orders-title {
+
+    color: white;
+
+    font-size: 26px;
+
+    margin-bottom: 20px;
+
+    flex-shrink: 0;
+
+}
+
+
+/* =======================================
+TOOLBAR
+======================================= */
+
+.admin-orders-toolbar {
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 20px;
+
+    flex-shrink: 0;
+
+    color: white;
+
+}
+
+.admin-orders-filter {
+
+    padding: 8px 10px;
+
+    border-radius: 6px;
+
+    border: none;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    color: rgba(0, 0, 0, 0.575);
+
+}
+
+
+/* =======================================
+TABLE WRAPPER
+======================================= */
+
+.admin-orders-table-wrapper {
+
+    flex: 1;
+
+    overflow-y: auto;
+
+    padding-right: 8px;
+
+}
+
+
+/* =======================================
+TABLE
+======================================= */
+
+.admin-orders-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    color: white;
+
+}
+
+
+/* HEADER */
+
+.admin-orders-table thead {
+
+    position: sticky;
+
+    top: 0;
+
+    background: rgba(45, 106, 79, 0.9);
+
+    backdrop-filter: blur(10px);
+
+    z-index: 2;
+
+}
+
+.admin-orders-table th {
+
+    text-align: left;
+
+    padding: 12px;
+
+    font-size: 14px;
+
+}
+
+
+/* BODY */
+
+.admin-orders-table td {
+
+    padding: 12px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+    font-size: 14px;
+
+    vertical-align: top;
+
+}
+
+.admin-orders-table tr:hover {
+
+    background: rgba(255, 255, 255, 0.05);
+
+}
+
+
+/* =======================================
+STATUS DROPDOWN
+======================================= */
+
+.order-status-dropdown {
+
+    padding: 6px 8px;
+
+    border-radius: 6px;
+
+    border: none;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+
+/* =======================================
+ORDER ITEMS
+======================================= */
+
+.order-items-cell {
+
+    min-width: 220px;
+
+}
+
+.order-item-tile {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 6px 0;
+
+}
+
+.order-item-image {
+
+    width: 45px;
+    height: 45px;
+
+    object-fit: cover;
+
+    border-radius: 6px;
+
+}
+
+.order-item-info {
+
+    display: flex;
+    flex-direction: column;
+
+    font-size: 13px;
+
+}
+
+.order-item-name {
+
+    font-weight: 500;
+
+}
+
+.order-item-qty {
+
+    color: rgba(255, 255, 255, 0.7);
+
+}
+
+.order-item-total {
+
+    color: #7ef0a3;
+
+    font-weight: 500;
+
+}
+
+
+/* =======================================
+SCROLLBAR
+======================================= */
+
+.admin-orders-table-wrapper::-webkit-scrollbar {
+    width: 8px;
+}
+
+.admin-orders-table-wrapper::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+}
+
+.admin-orders-table-wrapper::-webkit-scrollbar-track {
+    background: transparent;
+}

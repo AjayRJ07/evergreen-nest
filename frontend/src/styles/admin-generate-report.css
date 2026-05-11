@@ -1,0 +1,548 @@
+/* =====================================
+PAGE WRAPPER
+===================================== */
+
+.page-wrapper {
+    padding: 40px;
+    min-height: 100vh;
+}
+
+.admin-reports-page {
+    width: 100%;
+}
+
+
+/* =====================================
+MAIN LAYOUT
+===================================== */
+
+.report-layout {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+
+/* =====================================
+LEFT PANEL
+===================================== */
+
+.report-selector {
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    height: fit-content;
+
+    animation: slideInLeft .7s ease;
+
+}
+
+
+.report-selector-title {
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+
+/* =====================================
+REPORT TILES
+===================================== */
+
+.report-tile {
+
+    padding: 12px;
+    border-radius: 8px;
+
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    color: white;
+    cursor: pointer;
+
+    transition: 0.25s;
+
+}
+
+.report-tile:hover {
+
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+
+}
+
+.report-tile.active {
+    background: #2d6a4f;
+}
+
+
+/* =====================================
+RIGHT PANEL
+===================================== */
+
+.report-display {
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 650px;
+    height: 75vh;
+
+    animation: slideInRight .7s ease;
+
+}
+
+
+/* =====================================
+TITLE
+===================================== */
+
+.report-title {
+    font-size: 26px;
+    color: rgb(0, 0, 0);
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+TOOLBAR
+===================================== */
+
+.report-toolbar {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-bottom: 20px;
+
+}
+
+.report-btn {
+
+    padding: 8px 14px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #2d6a4f;
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+}
+
+.report-btn:hover {
+    background: #1b4332;
+}
+
+.report-download {
+
+    padding: 8px 14px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #444;
+    color: white;
+
+    cursor: pointer;
+
+}
+
+
+/* =====================================
+INPUTS
+===================================== */
+
+.report-select,
+.report-input {
+
+    padding: 8px;
+    border-radius: 6px;
+
+    border: none;
+
+    background: rgba(255, 255, 255, 0.15);
+    color: rgba(0, 0, 0, 0.616);
+
+}
+
+.report-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+
+/* =====================================
+SCROLLABLE REPORT AREA
+===================================== */
+
+.report-content-wrapper {
+
+    flex: 1;
+
+    overflow-y: auto;
+
+    padding-right: 8px;
+
+
+}
+
+#report-content {
+    background: rgba(187, 181, 181, 0.568);
+    color: black;
+    padding: 25px;
+    border-radius: 6px;
+}
+
+
+/* =====================================
+REPORT CONTENT
+===================================== */
+
+.report-content {
+
+    padding: 20px;
+
+    max-width: 100%;
+    margin: auto;
+
+    color: white;
+
+}
+
+
+/* =====================================
+REPORT HEADER
+===================================== */
+
+.report-header {
+
+    margin-bottom: 25px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+
+    padding-bottom: 10px;
+
+}
+
+.report-header h3 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+
+/* =====================================
+REPORT SECTION
+===================================== */
+
+.report-section {
+
+    margin-top: 30px;
+
+    padding: 20px;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    
+
+}
+
+.report-section h3 {
+
+    font-size: 20px;
+    margin-bottom: 16px;
+
+    font-weight: 600;
+    color: white;
+
+}
+
+
+/* =====================================
+TABLE
+===================================== */
+
+.report-table {
+
+    width: 100%;
+    border-collapse: collapse;
+
+    margin-top: 15px;
+    margin-bottom: 25px;
+
+    font-size: 14px;
+
+}
+
+.report-table thead {
+
+    background: #2d6a4f;
+
+}
+
+.report-table th {
+
+    padding: 12px;
+    text-align: left;
+
+    font-weight: 600;
+    letter-spacing: 0.3px;
+
+    background: #2d6a4f;
+    color: white;
+
+}
+
+.report-table td {
+
+    padding: 12px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+    vertical-align: top;
+    color: black;
+
+}
+
+.report-table tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.report-table tr:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+
+/* =====================================
+IMAGES
+===================================== */
+
+.report-plant-img {
+
+    width: 35px;
+    height: 35px;
+
+    object-fit: cover;
+    border-radius: 6px;
+
+}
+
+.report-item-img {
+
+    width: 40px;
+    height: 40px;
+
+    border-radius: 6px;
+    object-fit: cover;
+
+}
+
+
+/* =====================================
+ITEM TILE
+===================================== */
+
+.report-item-tile {
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 6px;
+
+}
+
+
+/* =====================================
+STOCK BADGES
+===================================== */
+
+.stock-badge {
+
+    padding: 4px 10px;
+    border-radius: 12px;
+
+    font-weight: 600;
+
+}
+
+.stock-badge.in {
+
+    background: #7ef0a3;
+    color: #7ef0a3;
+
+}
+
+.stock-badge.low {
+
+    background: rgba(211, 47, 47, 0.2);
+    color: #ff8f8f;
+
+}
+
+.stock-badge.out {
+
+    background: #d32f2f33;
+    color: #ff8f8f;
+
+}
+
+
+/* =====================================
+STATUS BADGES
+===================================== */
+
+.status-badge {
+
+    padding: 5px 12px;
+    border-radius: 12px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    text-transform: capitalize;
+
+}
+
+.status-processing {
+
+    background: rgba(255, 152, 0, 0.2);
+    color: #ffc46b;
+
+}
+
+.status-completed {
+
+    background: rgba(46, 125, 50, 0.2);
+    color: #7ef0a3;
+
+}
+
+.status-cancelled {
+
+    background: rgba(211, 47, 47, 0.2);
+    color: #ff8f8f;
+
+}
+
+.status-healthy {
+
+    background: #55d32f33;
+    color: #98ff8f;
+}
+
+.status-diseased {
+
+    background: #d32f2f33;
+    color: #ff4c4c;
+
+}
+
+.plant-stock.in {
+
+    background: rgba(46, 125, 50, .2);
+
+    color: #8fe2b1;
+
+}
+
+.plant-stock.out {
+
+    background: rgba(211, 47, 47, .2);
+
+    color: #ff8a8a;
+
+}
+
+.plant-stock.low {
+
+    background: #d3862f33;
+    color: #ffd28f;
+
+}
+
+
+/* =====================================
+SCROLLBAR
+===================================== */
+
+.report-content-wrapper::-webkit-scrollbar {
+    width: 8px;
+}
+
+.report-content-wrapper::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+}
+
+.report-content-wrapper::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+
+@keyframes slideInLeft {
+
+    from {
+        transform: translateX(-40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+}
+
+@keyframes slideInRight {
+
+    from {
+        transform: translateX(40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+}
+
+
+@keyframes slideInBottom {
+
+    from {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+}

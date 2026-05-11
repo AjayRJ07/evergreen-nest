@@ -1,0 +1,20 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Database & uploads
+backend/evergreen.db
+backend/uploads/predictions/
+
+# Node
+frontend/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Old/misc
+old data/

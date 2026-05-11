@@ -1,0 +1,374 @@
+/* ==============================
+GLASS CONTAINER
+============================== */
+
+.orders-glass-container {
+
+  width: 100%;
+  max-width: 1000px;
+
+  margin: 0 auto;
+
+  padding: 35px;
+
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255, 255, 255, 0.30);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+
+}
+
+
+/* ==============================
+TITLE
+============================== */
+
+.customer-orders-title {
+
+  font-size: 26px;
+
+  color: white;
+
+  margin-bottom: 25px;
+
+}
+
+
+/* ==============================
+EMPTY TEXT
+============================== */
+
+.orders-empty {
+
+  color: rgba(255, 255, 255, 0.75);
+
+}
+
+
+/* ==============================
+TABLE WRAPPER (SCROLL)
+============================== */
+
+.orders-table-wrapper {
+
+  max-height: calc(100vh - 280px);
+
+  overflow-y: auto;
+
+  padding-bottom: 15px;
+
+}
+
+
+/* ==============================
+SCROLLBAR
+============================== */
+
+.orders-table-wrapper::-webkit-scrollbar {
+  width: 8px;
+}
+
+.orders-table-wrapper::-webkit-scrollbar-thumb {
+
+  background: rgba(45, 106, 79, 0.9);
+
+  border-radius: 10px;
+
+}
+
+.orders-table-wrapper::-webkit-scrollbar-track {
+
+  background: rgba(255, 255, 255, 0.05);
+
+}
+
+
+/* ==============================
+TABLE
+============================== */
+
+.customer-orders-table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+  color: white;
+
+}
+
+
+/* HEADER */
+
+.customer-orders-table thead {
+
+  background: rgba(255, 255, 255, 0.08);
+
+}
+
+.customer-orders-table th {
+
+  position: sticky;
+
+  top: 0;
+
+  background: rgba(34, 104, 65, 0.842);
+
+  backdrop-filter: blur(12px);
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+
+
+  z-index: 5;
+
+  padding: 14px;
+
+  text-align: left;
+
+  font-weight: 600;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+
+}
+
+
+/* BODY */
+
+.customer-orders-table td {
+
+  padding: 16px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+
+  vertical-align: top;
+
+}
+
+.customer-orders-table tr:hover {
+
+  background: rgba(255, 255, 255, 0.05);
+
+}
+
+
+/* ==============================
+ORDER ID
+============================== */
+
+.order-id {
+
+  font-weight: 600;
+
+}
+
+
+/* ==============================
+ORDER ITEMS CELL
+============================== */
+
+.order-items-cell {
+
+  min-width: 240px;
+
+}
+
+
+/* ==============================
+ITEM TILE
+============================== */
+
+.order-item-tile {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 8px;
+
+}
+
+
+/* IMAGE */
+
+.order-item-image {
+
+  width: 45px;
+  height: 45px;
+
+  object-fit: cover;
+
+  border-radius: 6px;
+
+}
+
+
+/* INFO */
+
+.order-item-info {
+
+  display: flex;
+
+  flex-direction: column;
+
+  font-size: 13px;
+
+}
+
+.order-item-name {
+
+  font-weight: 600;
+
+}
+
+.order-item-qty {
+
+  color: rgba(255, 255, 255, 0.7);
+
+}
+
+.order-item-total {
+
+  color: #9be3b5;
+
+}
+
+
+/* ==============================
+TOTAL
+============================== */
+
+.order-total {
+
+  font-weight: 600;
+
+  color: #9be3b5;
+
+}
+
+
+/* ==============================
+DATE
+============================== */
+
+.order-date {
+
+  font-size: 13px;
+
+  color: rgba(255, 255, 255, 0.7);
+
+}
+
+
+/* ==============================
+STATUS
+============================== */
+
+.order-status {
+
+  padding: 4px 10px;
+
+  border-radius: 12px;
+
+  font-size: 13px;
+
+  text-transform: capitalize;
+
+}
+
+
+/* STATUS COLORS */
+
+.order-status.processing {
+
+  background: rgba(255, 193, 7, 0.2);
+
+  color: #ffd166;
+
+}
+
+.order-status.completed {
+
+  background: rgba(46, 204, 113, 0.2);
+
+  color: #9be3b5;
+
+}
+
+.order-status.cancelled {
+
+  background: rgba(231, 76, 60, 0.2);
+
+  color: #ff8a8a;
+
+}
+
+
+/* ==============================
+DROPDOWN
+============================== */
+
+.order-status-dropdown {
+
+  padding: 6px 10px;
+
+  border-radius: 6px;
+
+  border: none;
+
+  background: rgba(255, 255, 255, 0.15);
+
+  color: rgb(0, 0, 0);
+
+  cursor: pointer;
+
+}
+
+.order-status-dropdown option {
+
+  color: black;
+
+}
+
+@keyframes slideInTop {
+
+  from {
+    transform: translateY(-40px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+}
+
+@keyframes slideInBottom {
+
+  from {
+    transform: translateY(100px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+}
+
+.orders-glass-container {
+  animation: slideInTop .7s ease;
+}
+
+.orders-table-wrapper {
+  animation: slideInBottom .7s ease;
+}

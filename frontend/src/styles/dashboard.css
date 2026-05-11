@@ -1,0 +1,333 @@
+/* =========================
+ADMIN DASHBOARD CONTAINER
+========================= */
+
+.admin-dashboard-container {
+
+  width: 100%;
+
+  overflow-x: hidden;
+
+}
+
+.admin-dashboard-title {
+
+  font-size: 28px;
+
+  font-weight: 600;
+
+  color: white;
+
+  margin-bottom: 30px;
+
+  animation: slideInLeft .7s ease;
+}
+
+
+/* =========================
+MAIN LAYOUT
+========================= */
+
+.admin-dashboard-layout {
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 30px;
+
+  overflow: hidden;
+
+}
+
+
+/* =========================
+LEFT PANEL
+========================= */
+
+.admin-dashboard-left {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 18px;
+
+
+}
+
+
+/* =========================
+RIGHT PANEL
+========================= */
+
+.admin-dashboard-right {
+
+  height: 100%;
+  overflow: hidden;
+
+}
+
+
+/* =========================
+INFO PANEL
+========================= */
+
+.dashboard-info-panel {
+
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border-radius: 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.30);
+
+  padding: 28px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 14px;
+
+  min-height: 300px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+
+  animation: slideInRight .7s ease;
+
+}
+
+.dashboard-info-title {
+
+  font-size: 20px;
+
+  font-weight: 600;
+
+  color: white;
+
+
+}
+
+.dashboard-info-text {
+
+  color: rgba(255, 255, 255, 0.75);
+
+  line-height: 1.6;
+
+}
+
+
+/* =========================
+ROW STRUCTURE
+========================= */
+
+.dashboard-row {
+
+  display: flex;
+
+  gap: 16px;
+
+  padding-top: 5px;
+
+}
+
+
+/* =========================
+SINGLE CARD
+========================= */
+
+.dashboard-single-card {
+
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border-radius: 12px;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  padding: 22px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+
+  cursor: pointer;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  animation: slideInLeft .7s ease;
+
+}
+
+.dashboard-single-card:hover {
+
+  transform: translateY(-4px);
+
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+
+}
+
+
+/* =========================
+DUAL CARD ROW
+========================= */
+
+.dashboard-dual-card {
+
+  display: flex;
+
+  gap: 16px;
+
+}
+
+
+/* =========================
+CARD
+========================= */
+
+.dashboard-card {
+
+  flex: 1;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border-radius: 12px;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  padding: 22px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+
+  cursor: pointer;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  animation: slideInLeft .7s ease;
+
+
+}
+
+.dashboard-card:hover {
+
+  transform: translateY(-4px);
+
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+
+}
+
+
+/* =========================
+CARD TEXT
+========================= */
+
+.dashboard-card-title {
+
+  font-size: 15px;
+
+  color: rgba(255, 255, 255, 0.75);
+
+}
+
+.dashboard-card-value {
+
+  font-size: 30px;
+
+  font-weight: 600;
+
+  color: #9be3b5;
+
+}
+
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+  .admin-dashboard-layout {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .dashboard-dual-card {
+
+    flex-direction: column;
+
+  }
+
+}
+
+
+
+@keyframes slideInTop {
+
+  from {
+    transform: translateY(-40px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+}
+
+@keyframes slideInBottom {
+
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+}
+
+@keyframes slideInLeft {
+
+  from {
+    transform: translateX(-40px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+}
+
+@keyframes slideInRight {
+
+  from {
+    transform: translateX(40px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+}
